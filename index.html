@@ -9,8 +9,8 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <title>Mesto</title>
     <link rel="icon" type="image/svg+xml" href="./assets/logo-C_QQpFK1.svg" />
-    <script type="module" crossorigin src="./assets/index-BEKR68lN.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DTaTks9j.css">
+    <script type="module" crossorigin src="./assets/index-Rdh-4SQW.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Vbriw9_B.css">
   </head>
   <body class="page">
     <div class="page__content">
@@ -24,7 +24,7 @@
       <main class="content">
         <section class="connection page__section" aria-labelledby="connection-title" hidden>
           <h1 id="connection-title">Подключение к Mesto</h1>
-          <form class="connection__form" method="post">
+          <form class="connection__form" method="post" autocomplete="off">
             <label>
               Идентификатор группы
               <input class="popup__input" name="group" required pattern=".*\S.*" spellcheck="false" />
@@ -36,19 +36,19 @@
             <button type="submit" class="button popup__button">Подключиться</button>
           </form>
         </section>
-        <p class="page__status page__section" role="status" hidden></p>
+        <p class="page__status page__section" role="status"></p>
         <section class="profile page__section" hidden>
           <button type="button" class="profile__image" aria-label="Обновить аватар"></button>
           <div class="profile__info">
-            <h1 class="profile__title"></h1>
+            <h1 class="profile__title">Профиль</h1>
             <button class="profile__edit-button" type="button" aria-label="Редактировать профиль"></button>
             <p class="profile__description"></p>
           </div>
           <button class="profile__add-button" type="button" aria-label="Добавить карточку"></button>
         </section>
-        <section class="places page__section">
-          <ul class="places__list"></ul>
-        </section>
+        <div class="places page__section">
+          <ul class="places__list" aria-label="Карточки мест"></ul>
+        </div>
       </main>
       <footer class="footer page__section">
         <p class="footer__copyright">© 2025 Mesto Russia</p>
@@ -99,7 +99,7 @@
             >
               Сохранить
             </button>
-            <p class="popup__submit-error" role="status" hidden></p>
+            <p class="popup__submit-error" role="status"></p>
           </form>
         </div>
       </div>
@@ -146,7 +146,7 @@
             >
               Создать
             </button>
-            <p class="popup__submit-error" role="status" hidden></p>
+            <p class="popup__submit-error" role="status"></p>
           </form>
         </div>
       </div>
@@ -184,7 +184,7 @@
             >
               Сохранить
             </button>
-            <p class="popup__submit-error" role="status" hidden></p>
+            <p class="popup__submit-error" role="status"></p>
           </form>
         </div>
       </div>
@@ -195,7 +195,7 @@
           <h2 class="popup__title" id="remove-title">Вы уверены?</h2>
           <form class="popup__form" name="remove-card" novalidate>
             <button type="submit" class="button popup__button">Да</button>
-            <p class="popup__submit-error" role="status" hidden></p>
+            <p class="popup__submit-error" role="status"></p>
           </form>
         </div>
       </div>
